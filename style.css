@@ -1,0 +1,59 @@
+body {
+    font-family: 'Noto Sans JP', sans-serif;
+    background: #ffeef0;
+    color: #333;
+    margin: 0;
+    padding: 40px;
+    text-align: center;
+  }
+  
+  /* カード全体 */
+  .card {
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 30px;
+  }
+  
+  /* タイトル */
+  h1 {
+    color: #ff6b6b;
+    margin-bottom: 10px;
+  }
+  
+  /* テキスト全般 */
+  p {
+    margin: 8px 0;
+  }
+  
+  /* セクション見出し */
+  h2 {
+    margin-top: 20px;
+    color: #ff7b7b;
+    font-size: 20px;
+  }
+  
+  /* リスト */
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  li {
+    background: #fff5f6;
+    margin: 6px 0;
+    padding: 8px;
+    border-radius: 10px;
+    font-weight: 500;
+  }
+  
+  /* 最後のひとこと */
+  .card p:last-child {
+    margin-top: 16px;
+    font-weight: bold;
+    color: #444;
+  }
+  
